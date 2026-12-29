@@ -1,0 +1,13 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "local-backend", "runtimeExecutable": "node", "runtimeArgs": ["tests/support/local-backend.ts"], "port": 54321 },
+    {
+      "name": "web-local",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["expo", "start", "--web", "--port", "8081"],
+      "port": 8081,
+      "env": { "EXPO_PUBLIC_SUPABASE_URL": "http://localhost:54321", "EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY": "local" }
+    }
+  ]
+}

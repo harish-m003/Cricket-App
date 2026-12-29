@@ -1,9 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
 :root {
-  --font-display:
-    Spline Sans, Inter, ui-sans-serif, system-ui, sans-serif, Apple Color Emoji, Segoe UI Emoji,
-    Segoe UI Symbol, Noto Color Emoji;
-  --font-mono:
-    ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, Courier New, monospace;
-  --font-rounded: 'SF Pro Rounded', 'Hiragino Maru Gothic ProN', Meiryo, 'MS PGothic', sans-serif;
-  --font-serif: Georgia, 'Times New Roman', serif;
+  --bg: 255 253 242;
+  --surface: 255 255 255;
+  --raised: 245 240 222;
+  --line: 230 223 200;
+  --ink: 16 28 22;
+  --muted: 88 96 84;
+  --pitch: 11 110 69;
+  --on-pitch: 255 253 242;
+  --field: 9 51 36;
+  --ball: 190 35 45;
+  --gold: 118 77 0;
+  --sky: 21 101 168;
+}
+
+.dark:root {
+  --bg: 9 18 14;
+  --surface: 17 30 24;
+  --raised: 27 44 36;
+  --line: 40 60 50;
+  --ink: 255 253 242;
+  --muted: 152 172 161;
+  --pitch: 66 201 138;
+  --on-pitch: 4 28 18;
+  --field: 13 58 41;
+  --ball: 255 112 112;
+  --gold: 240 190 80;
+  --sky: 106 180 240;
 }
